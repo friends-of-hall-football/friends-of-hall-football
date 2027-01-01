@@ -11,8 +11,13 @@
       "key": "newsletter"
     },
     {
-      "name": "Next Up game",
+      "name": "Follow on Social",
       "visible": true,
+      "key": "social"
+    },
+    {
+      "name": "Next Up game",
+      "visible": false,
       "key": "nextUp"
     },
     {
@@ -21,19 +26,14 @@
       "key": "schedule"
     },
     {
-      "name": "Follow on Social",
+      "name": "Titans News",
       "visible": true,
-      "key": "social"
+      "key": "news"
     },
     {
       "name": "Lend a Hand (volunteer)",
       "visible": true,
       "key": "volunteer"
-    },
-    {
-      "name": "Titans News",
-      "visible": true,
-      "key": "news"
     }
   ]
 }
