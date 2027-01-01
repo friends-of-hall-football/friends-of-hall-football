@@ -1,0 +1,39 @@
+{
+  "sections": [
+    {
+      "name": "Sponsors",
+      "visible": true,
+      "key": "sponsors"
+    },
+    {
+      "name": "Newsletter",
+      "visible": true,
+      "key": "newsletter"
+    },
+    {
+      "name": "Next Up game",
+      "visible": true,
+      "key": "nextUp"
+    },
+    {
+      "name": "Full schedule",
+      "visible": true,
+      "key": "schedule"
+    },
+    {
+      "name": "Follow on Social",
+      "visible": true,
+      "key": "social"
+    },
+    {
+      "name": "Lend a Hand (volunteer)",
+      "visible": true,
+      "key": "volunteer"
+    },
+    {
+      "name": "Titans News",
+      "visible": true,
+      "key": "news"
+    }
+  ]
+}

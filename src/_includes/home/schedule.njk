@@ -1,0 +1,21 @@
+    <div class="section-head">
+      <h3 style="font-size:32px;color:var(--navy)">{{ pages.scheduleSection.fullHeading }}</h3>
+      <a class="inline-link" href="{{ site.ciacUrl }}" target="_blank" rel="noopener">View on CIAC <svg class="external-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"></path><path d="M20 4 11 13"></path><path d="M19 15v4a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h4"></path></svg></a>
+    </div>
+    <div class="schedule">
+      <div class="schedule-head">
+        <div>Date</div>
+        <div>Time</div>
+        <div>Opponent</div>
+        <div>Site</div>
+      </div>
+        {% for g in schedule.games %}
+        <div class="game-row{% if g.home %} is-home{% endif %}">
+          <div class="game-date">{{ g.date }}</div>
+          <div class="game-time">{{ g.time }}</div>
+          <div class="game-opponent"><strong>{{ g.opponent }}</strong><span class="game-tag">{{ g.type }}</span></div>
+          <div class="game-site">{{ g.site }}</div>
+        </div>
+        {% endfor %}
+    </div>
+    <p class="section-note">Dates and times occasionally change. The <a href="{{ site.ciacUrl }}" target="_blank" rel="noopener">official CIAC schedule</a> is always the source of record.</p>

@@ -1,0 +1,16 @@
+      <div class="section-head">
+        <h2>{{ pages.newsSection.heading }}</h2>
+              </div>
+      <div class="news-grid">
+        {% for post in collections.posts | reverse %}
+        <article class="post-card">
+          {% if post.data.image %}<div class="post-card-photo"><img src="{{ post.data.image | asset }}" alt=""></div>{% endif %}
+          <div class="post-card-body">
+            <div class="post-date">{{ post.data.date | postDate }}</div>
+            <h3>{{ post.data.title }}</h3>
+            {{ post.content | safe }}
+            <a class="post-more" href="{{ post.url }}">Read more &rarr;</a>
+          </div>
+        </article>
+        {% endfor %}
+      </div>

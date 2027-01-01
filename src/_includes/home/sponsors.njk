@@ -1,0 +1,12 @@
+      <div class="section-head section-head--split">
+        <h2>{{ pages.sponsorBand.heading }}</h2>
+        <div class="sponsor-actions">
+          <a class="btn btn--outline btn--small" href="/sponsors.html">See All Sponsors</a>
+          <a class="btn btn--primary btn--small" href="/sponsors.html#levels">Become a Sponsor</a>
+        </div>
+      </div>
+      <div class="sponsor-grid">
+        {% for s in sponsors.list %}
+        <div class="sponsor-tile" data-weight="{{ s.tier | tierWeight(sponsorLevels.levels) }}"{% if s.description %} data-name="{{ s.name }}" data-description="{{ s.description }}" data-logo="{{ s.logo | asset }}" data-website="{{ s.website }}"{% endif %}>{% if s.website or s.description %}<a href="{{ s.website or '#' }}"{% if s.website %} target="_blank" rel="noopener"{% endif %}>{% endif %}<img src="{{ s.logo | asset }}" alt="{{ s.name }}">{% if s.website or s.description %}</a>{% endif %}</div>
+        {% endfor %}
+      </div>

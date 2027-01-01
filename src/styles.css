@@ -1056,3 +1056,10 @@ a:hover { color: var(--navy); }
   .store-banner-copy strong { font-size: 17px; }
   .store-banner-btn { order: 3; flex: 1 1 100%; justify-content: center; }
 }
+
+/* ---------- homepage section backgrounds ---------- */
+/* Assigned by src/_data/homeLayout.js, because the order is set in the CMS. */
+.home-white { background: var(--white); border: 0; }
+.home-wash { background: var(--wash); border-top: 1px solid #e2e8ef; border-bottom: 1px solid #e2e8ef; }
+.home-joined { padding-top: 0; border-top: 0; }
+.home-wash:has(+ .home-joined) { border-bottom: 0; }

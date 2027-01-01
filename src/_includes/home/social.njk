@@ -1,0 +1,15 @@
+    <div class="social-band">
+      <div class="social-band-copy">
+        <h2>{{ pages.socialBand.heading }}</h2>
+        <p>{{ pages.socialBand.body }}</p>
+      </div>
+      <div class="social-cards">
+        {% for p in socialPlatforms %}{% if site[p.urlKey] %}
+        <a class="social-card social-card--{{ p.key }}" href="{{ site[p.urlKey] }}" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">{{ p.icon | safe }}</svg>
+          <span class="social-card-name">{{ p.label }}</span>
+          <span class="social-card-go">Follow &rarr;</span>
+        </a>
+        {% endif %}{% endfor %}
+      </div>
+    </div>

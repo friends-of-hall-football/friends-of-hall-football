@@ -272,6 +272,28 @@ collections:
               - { name: link, label: "Stripe Payment Link URL", widget: string }
           - { name: customLink, label: "Custom-amount Payment Link URL", widget: string }
 
+      - name: homepage
+        label: "Homepage Layout"
+        file: "src/_data/homepage.json"
+        fields:
+          - name: sections
+            label: "Homepage sections"
+            label_singular: "Section"
+            widget: list
+            allow_add: false
+            allow_remove: false
+            collapsed: true
+            summary: "{{fields.name}}"
+            hint: >-
+              Drag to change the order on the homepage. Untick "Show on homepage"
+              to hide a section, for example Next Up in the offseason. The store
+              banner and top banner always stay first. Backgrounds adjust
+              automatically. To edit a section's wording, use Page Text.
+            fields:
+              - { name: name, label: "Section", widget: string, readonly: true }
+              - { name: visible, label: "Show on homepage", widget: boolean, default: true, required: false }
+              - { name: key, widget: hidden }
+
       - name: nav
         label: "Navigation Menu"
         file: "src/_data/nav.json"
